@@ -1,20 +1,21 @@
-# Jest Tabanlı Akıllı Sunum ve Çizim Sistemi
+# Gesture-Based Smart Presentation and Drawing System
 
-Bu proje, kullanıcıların PDF ve PowerPoint sunumlarını kamera üzerinden algılanan el hareketleriyle temassız şekilde kontrol edebilmesi amacıyla geliştirilmiştir. Sistem, el jestlerini algılayarak sayfa geçişi yapabilir, PDF üzerinde çizim yapılmasını sağlayabilir ve sunum sürecini daha etkileşimli hale getirir.
+This project is a desktop application that allows users to control PDF and PowerPoint presentations using hand gestures detected through a camera. The system provides touchless presentation control, PDF viewing, gesture-based page navigation, and drawing support on PDF slides.
 
-## Özellikler
+## Features
 
-- PDF sunumlarını uygulama içerisinde açma ve kontrol etme
-- PowerPoint sunumlarını açık slayt gösterisi üzerinden kontrol etme
-- Klasik mod: Açık el ile sonraki sayfa, yumruk ile önceki sayfa
-- Sihirli mod: Elin sağ/sol bölgelere hareketiyle sayfa geçişi
-- PDF üzerinde temassız çizim yapma
-- Kamera önizleme ekranı
-- Sunum ekranı desteği
-- Türkçe arayüz
-- Ayarlar bölümü ile kamera, el tercihi, hassasiyet ve çizim ayarlarını yönetme
+- PDF presentation viewing and control
+- PowerPoint presentation control through an active slideshow
+- Gesture-based page navigation
+- Classic mode: open hand for next page, fist for previous page
+- Magic mode: hand movement to the right or left control areas for navigation
+- Touchless drawing on PDF pages
+- Camera preview panel
+- Presentation screen support
+- Settings section for language, camera, hand preference, gesture sensitivity, and drawing options
+- User-friendly desktop interface
 
-## Kullanılan Teknolojiler
+## Technologies Used
 
 - Python
 - PySide6
@@ -23,9 +24,17 @@ Bu proje, kullanıcıların PDF ve PowerPoint sunumlarını kamera üzerinden al
 - PyMuPDF
 - pywin32
 
-## Kurulum
+## Project Structure
 
-Öncelikle gerekli kütüphaneleri yükleyin:
-
-```bash
-pip install -r requirements.txt
+```text
+gesture_presentation_system/
+├── app/
+│   └── ui/
+│       └── main_window.py
+├── assets/
+│   └── icons/
+├── data/
+├── main.py
+├── requirements.txt
+├── README.md
+└── .gitignore
